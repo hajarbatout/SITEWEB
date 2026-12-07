@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700">
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#faf0eb"/>
+      <stop offset="1" stop-color="#e9d4cd"/>
+    </linearGradient>
+    <linearGradient id="compact" x2="1" y2="1">
+      <stop stop-color="#e7c894"/>
+      <stop offset=".45" stop-color="#b68b53"/>
+      <stop offset="1" stop-color="#f0d7a8"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+  </defs>
+  <rect width="700" height="700" fill="url(#background)"/>
+  <circle cx="150" cy="145" r="108" fill="#fff" opacity=".29"/>
+  <ellipse cx="350" cy="558" rx="175" ry="28" fill="#59434a" opacity=".2" filter="url(#shadow)"/>
+  <g transform="rotate(-8 350 350)">
+    <rect x="205" y="224" width="290" height="288" rx="40" fill="url(#compact)" stroke="#a77c48" stroke-width="5"/>
+    <rect x="226" y="245" width="248" height="246" rx="31" fill="#f3e3d6" stroke="#f8e6cb" stroke-width="5"/>
+    <circle cx="350" cy="360" r="91" fill="#c66f7c"/>
+    <circle cx="350" cy="360" r="73" fill="#d98791"/>
+    <circle cx="350" cy="360" r="55" fill="#e69da2"/>
+    <text x="350" y="294" fill="#77563e" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="2">GOLDEN ROSE</text>
+    <text x="350" y="464" fill="#77563e" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" letter-spacing="2">NUDE LOOK</text>
+  </g>
+  <text x="350" y="625" fill="#806168" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" letter-spacing="5">SOFT BLUSH</text>
+</svg>

@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMIÈRE BEAUTY | Beauty Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="announcement" data-i18n="announcement">
+    ✨ A little beauty, a lot of confidence — Welcome to Lumière Beauty
+  </div>
+
+  <header class="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">LUMIÈRE<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-i18n="home"></a></li>
+        <li><a href="#shop" data-i18n="shop"></a></li>
+        <li><a href="#skincare" data-i18n="skincare"></a></li>
+        <li><a href="#makeup" data-i18n="makeup"></a></li>
+        <li><a href="#about" data-i18n="ourStory"></a></li>
+        <li><a href="#contact" data-i18n="contact"></a></li>
+      </ul>
+
+      <label class="language-picker">
+        <i class="fas fa-globe" aria-hidden="true"></i>
+        <select id="languageSelector" aria-label="Select language" data-i18n-aria-label="selectLanguage">
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="ar">العربية</option>
+        </select>
+      </label>
+
+      <button class="cart-button" id="cartButton">
+        <i class="fas fa-bag-shopping"></i>
+        <span data-i18n="bag"></span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <nav class="brand-nav" aria-label="Shop by brand" data-i18n-aria-label="shopByBrand">
+    <span data-i18n="shopByBrand"></span>
+    <a href="#essence" aria-label="Essence"><img src="images/makeup/brand-essence.jpg" alt="Essence"></a>
+    <a href="#topface" aria-label="Topface"><img src="images/makeup/brand-topface.jpg" alt="Topface"></a>
+    <a href="#flormar" aria-label="Flormar"><img src="images/makeup/brand-flormar.jpg" alt="Flormar"></a>
+    <a href="#catrice" aria-label="Catrice"><img src="images/makeup/brand-catrice.jpg" alt="Catrice"></a>
+    <a href="#korean-skincare" aria-label="Korean skincare"><img src="images/skincare/centella-collection.jpg" alt="Korean skincare"></a>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <span class="eyebrow" data-i18n="heroEyebrow"></span>
+        <h1 data-i18n-html="heroTitle"></h1>
+        <p data-i18n="heroDescription"></p>
+        <a href="#shop" class="main-button">
+          <span data-i18n="exploreCollection"></span> <i class="fas fa-arrow-right"></i>
+        </a>
+        <div class="hero-note">
+          <i class="fas fa-leaf"></i>
+          <span data-i18n="heroNote"></span>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="images/beauty-brands-hero.png"
+          alt="Beauty and makeup products from popular brands"
+        >
+        <div class="floating-label">
+          <span>YOUR SKIN</span>
+          <strong>Your Beauty</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits">
+      <div><i class="fas fa-heart"></i><span data-i18n="benefitRoutine"></span></div>
+      <div><i class="fas fa-star"></i><span data-i18n="benefitEssentials"></span></div>
+      <div><i class="fas fa-gift"></i><span data-i18n="benefitDetails"></span></div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories section" id="skincare">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="categoryEyebrow"></span>
+        <h2 data-i18n-html="categoryTitle"></h2>
+        <p data-i18n="categoryDescription"></p>
+      </div>
+
+      <div class="category-grid">
+        <a href="#shop" class="category-card" id="makeup" data-filter-link="Makeup">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=85" alt="Makeup">
+          <span data-i18n="makeup"></span>
+          <small data-i18n="expressBeauty"></small>
+        </a>
+
+        <a href="#korean-skincare" class="category-card">
+          <img src="images/skincare/centella-collection.jpg" alt="Korean skincare products">
+          <span data-i18n="koreanSkincareNav"></span>
+          <small data-i18n="koreanSkincareCardDescription"></small>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="shop section" id="shop">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="shopEyebrow"></span>
+        <h2 data-i18n-html="shopTitle"></h2>
+        <p data-i18n="shopDescription"></p>
+      </div>
+
+      <div class="shop-tools">
+        <div class="filters">
+          <button class="filter-btn active" data-filter="All" data-i18n="all"></button>
+          <button class="filter-btn" data-filter="Skincare" data-i18n="skincare"></button>
+          <button class="filter-btn" data-filter="Makeup" data-i18n="makeup"></button>
+          <button class="filter-btn" data-filter="Accessories" data-i18n="accessories"></button>
+        </div>
+
+        <label class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="search" id="searchInput" data-i18n-placeholder="searchProducts" placeholder="Search products...">
+        </label>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+      </div>
+
+      <p class="no-results" id="noResults" data-i18n="noResults"></p>
+    </section>
+
+    <p class="managed-content-status" id="managedContentStatus" role="status" hidden></p>
+    <section class="section managed-content" id="managedContent" hidden>
+      <div class="managed-content-grid" id="managedContentGrid"></div>
+    </section>
+
+    <section class="section shop brand-collection" id="essence">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="essenceEyebrow"></span>
+        <h2 data-i18n-html="essenceTitle"></h2>
+        <p data-i18n="essenceDescription"></p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="Makeup" data-name="essence I Love Extreme Mascara">
+          <div class="product-image">
+            <span class="tag" data-i18n="trending"></span>
+            <img src="images/makeup/essence-product-03.jpg" alt="essence I Love Extreme mascara">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="essenceMascara"></h3>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>33 MAD</strong>
+              <button class="add-button" data-name="essence I Love Extreme Mascara" data-product-key="essenceMascara" data-price="33">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="essence Extreme Shine Volume Lipgloss">
+          <div class="product-image">
+            <span class="tag" data-i18n="trending"></span>
+            <img src="images/makeup/essence-product-01.jpg" alt="essence Extreme Shine Volume lip gloss">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="essenceGloss"></h3>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>25 MAD</strong>
+              <button class="add-button" data-name="essence Extreme Shine Volume Lipgloss" data-product-key="essenceGloss" data-price="25">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="essence What a Tint Lip and Cheek Tint">
+          <div class="product-image">
+            <span class="tag" data-i18n="trending"></span>
+            <img src="images/makeup/essence-product-02.jpg" alt="essence What a Tint lip and cheek tint">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="essenceTint"></h3>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>35 MAD</strong>
+              <button class="add-button" data-name="essence What a Tint Lip and Cheek Tint" data-product-key="essenceTint" data-price="35">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="essence Lash Without Limits Mascara">
+          <div class="product-image">
+            <span class="tag" data-i18n="trending"></span>
+            <img src="images/makeup/essence-product-03.jpg" alt="essence Lash Without Limits mascara">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="essenceLimitsMascara"></h3>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>43 MAD</strong>
+              <button class="add-button" data-name="essence Lash Without Limits Mascara" data-product-key="essenceLimitsMascara" data-price="43">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="essence Lash Without Limits Mascara Pink">
+          <div class="product-image">
+            <span class="tag" data-i18n="trending"></span>
+            <img src="images/makeup/essence-product-04.jpg" alt="essence Lash Without Limits mascara in pink packaging">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="essenceLimitsPinkMascara"></h3>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>43 MAD</strong>
+              <button class="add-button" data-name="essence Lash Without Limits Mascara Pink" data-product-key="essenceLimitsPinkMascara" data-price="43">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="essence The Blush">
+          <div class="product-image">
+            <span class="tag" data-i18n="bestseller"></span>
+            <img src="images/makeup/essence-product-05.jpg" alt="essence The Blush compact">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="essenceBlush"></h3>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>33 MAD</strong>
+              <button class="add-button" data-name="essence The Blush" data-product-key="essenceBlush" data-price="33">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="essence Hydra Kiss Lip Oil">
+          <div class="product-image">
+            <span class="tag" data-i18n="trending"></span>
+            <img src="images/makeup/essence-product-06.jpg" alt="essence Hydra Kiss lip oil">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="essenceLipOil"></h3>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>33 MAD</strong>
+              <button class="add-button" data-name="essence Hydra Kiss Lip Oil" data-product-key="essenceLipOil" data-price="33">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="essence Lash Princess Mascara">
+          <div class="product-image">
+            <span class="tag" data-i18n="trending"></span>
+            <img src="images/makeup/essence-product-07.jpg" alt="essence Lash Princess mascara in green and black packaging">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="essenceLashPrincess"></h3>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>39 MAD</strong>
+              <button class="add-button" data-name="essence Lash Princess Mascara" data-product-key="essenceLashPrincess" data-price="39">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="essence Soft Baked Blush">
+          <div class="product-image">
+            <span class="tag" data-i18n="new"></span>
+            <img src="images/makeup/essence-product-08.jpg" alt="essence Soft Baked blush">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="essenceBakedBlush"></h3>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>33 MAD</strong>
+              <button class="add-button" data-name="essence Soft Baked Blush" data-product-key="essenceBakedBlush" data-price="33">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="essence Fix and Last 14h Loose Powder">
+          <div class="product-image">
+            <span class="tag" data-i18n="bestseller"></span>
+            <img src="images/makeup/essence-product-09.jpg" alt="essence Fix and Last 14h loose powder">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="essencePowder"></h3>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>45 MAD</strong>
+              <button class="add-button" data-name="essence Fix and Last 14h Loose Powder" data-product-key="essencePowder" data-price="45">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="essence Banana Loose Powder" data-reference="https://www.essence.eu/fr-ma/c/152016/face-make-up">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/essence-product-new-01.jpg" alt="essence banana loose powder"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="essenceBananaPowder"></h3><a class="product-reference" href="https://www.essence.eu/fr-ma/c/152016/face-make-up" target="_blank" rel="noopener" data-i18n="officialReference"></a><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>45 MAD</strong><button class="add-button" data-name="essence Banana Loose Powder" data-product-key="essenceBananaPowder" data-price="45"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="essence Blush Crush" data-reference="https://www.essence.eu/fr-ma/c/152016/face-make-up">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/essence-product-new-02.jpg" alt="essence Blush Crush"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="essenceBlushCrush"></h3><a class="product-reference" href="https://www.essence.eu/fr-ma/c/152016/face-make-up" target="_blank" rel="noopener" data-i18n="officialReference"></a><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>33 MAD</strong><button class="add-button" data-name="essence Blush Crush" data-product-key="essenceBlushCrush" data-price="33"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="essence Cushion Foundation" data-reference="https://www.essence.eu/fr-ma/c/152016/face-make-up">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/essence-product-new-03.jpg" alt="essence Cushion Foundation"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="essenceCushionFoundation"></h3><a class="product-reference" href="https://www.essence.eu/fr-ma/c/152016/face-make-up" target="_blank" rel="noopener" data-i18n="officialReference"></a><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>55 MAD</strong><button class="add-button" data-name="essence Cushion Foundation" data-product-key="essenceCushionFoundation" data-price="55"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="essence I Love Extreme Mascara Duo" data-reference="https://www.essence.eu/fr-ma/c/152015/eyes-make-up">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/essence-product-new-04.jpg" alt="essence I Love Extreme mascara duo"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="essenceMascaraDuo"></h3><a class="product-reference" href="https://www.essence.eu/fr-ma/c/152015/eyes-make-up" target="_blank" rel="noopener" data-i18n="officialReference"></a><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>33 MAD</strong><button class="add-button" data-name="essence I Love Extreme Mascara Duo" data-product-key="essenceMascaraDuo" data-price="33"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="essence Soft Touch Blush" data-reference="https://www.essence.eu/fr-ma/c/152016/face-make-up">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/essence-product-new-05.jpg" alt="essence Soft Touch blush"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="essenceSoftTouchBlush"></h3><a class="product-reference" href="https://www.essence.eu/fr-ma/c/152016/face-make-up" target="_blank" rel="noopener" data-i18n="officialReference"></a><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>33 MAD</strong><button class="add-button" data-name="essence Soft Touch Blush" data-product-key="essenceSoftTouchBlush" data-price="33"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="essence Milky Glazed Lip Marker" data-reference="https://www.essence.eu/fr-ma/c/152014/lips-make-up">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/essence-product-new-06.jpg" alt="essence Milky Glazed lip marker"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="essenceMilkyLipMarker"></h3><a class="product-reference" href="https://www.essence.eu/fr-ma/c/152014/lips-make-up" target="_blank" rel="noopener" data-i18n="officialReference"></a><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>27 MAD</strong><button class="add-button" data-name="essence Milky Glazed Lip Marker" data-product-key="essenceMilkyLipMarker" data-price="27"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="essence Lash & Brow Sculpting Mascara" data-reference="https://www.essence.eu/fr-ma/c/152015/eyes-make-up">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/essence-product-new-07.jpg" alt="essence lash brow sculpting mascara"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="essenceLashBrowMascara"></h3><a class="product-reference" href="https://www.essence.eu/fr-ma/c/152015/eyes-make-up" target="_blank" rel="noopener" data-i18n="officialReference"></a><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>21 MAD</strong><button class="add-button" data-name="essence Lash & Brow Sculpting Mascara" data-product-key="essenceLashBrowMascara" data-price="21"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="essence Lash Princess Curl Mascara" data-reference="https://www.essence.eu/fr-ma/c/152015/eyes-make-up">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/essence-product-new-10.jpg" alt="essence Lash Princess curl mascara"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="essenceCurlMascara"></h3><a class="product-reference" href="https://www.essence.eu/fr-ma/c/152015/eyes-make-up" target="_blank" rel="noopener" data-i18n="officialReference"></a><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>39 MAD</strong><button class="add-button" data-name="essence Lash Princess Curl Mascara" data-product-key="essenceCurlMascara" data-price="39"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shop brand-collection" id="topface">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="topfaceEyebrow"></span>
+        <h2 data-i18n-html="topfaceTitle"></h2>
+        <p data-i18n="topfaceDescription"></p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="Makeup" data-name="Topface Natural Glow CC Cream SPF 50" data-reference="https://topface.com.tr/">
+          <div class="product-image">
+            <span class="tag" data-i18n="new"></span>
+            <img src="images/makeup/topface-product-02.jpg" alt="Topface Natural Glow CC Cream SPF 50">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="topfaceCcCream"></h3>
+            <a class="product-reference" href="https://topface.com.tr/" target="_blank" rel="noopener" data-i18n="officialReference"></a>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>149 DH</strong>
+              <button class="add-button" data-name="Topface Natural Glow CC Cream SPF 50" data-product-key="topfaceCcCream" data-price="149">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Topface Super Match Concealer" data-reference="https://topface.com.tr/">
+          <div class="product-image">
+            <span class="tag" data-i18n="bestseller"></span>
+            <img src="images/makeup/topface-product-03.jpg" alt="Topface Super Match concealer">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="topfaceConcealer"></h3>
+            <a class="product-reference" href="https://topface.com.tr/" target="_blank" rel="noopener" data-i18n="officialReference"></a>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>119 DH</strong>
+              <button class="add-button" data-name="Topface Super Match Concealer" data-product-key="topfaceConcealer" data-price="119">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="Topface Skin Editor Matte Foundation" data-reference="https://topface.com.tr/">
+          <div class="product-image">
+            <span class="tag" data-i18n="trending"></span>
+            <img src="images/makeup/topface-product-04.jpg" alt="Topface Skin Editor Matte foundation">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="topfaceFoundation"></h3>
+            <a class="product-reference" href="https://topface.com.tr/" target="_blank" rel="noopener" data-i18n="officialReference"></a>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>189 DH</strong>
+              <button class="add-button" data-name="Topface Skin Editor Matte Foundation" data-product-key="topfaceFoundation" data-price="189">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="Topface Sensitive 3 in 1 Concealer" data-reference="https://topface.com.tr/">
+          <div class="product-image">
+            <span class="tag" data-i18n="new"></span>
+            <img src="images/makeup/topface-product-05.jpg" alt="Topface Sensitive 3 in 1 concealer shades">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="topfaceSensitiveConcealer"></h3>
+            <a class="product-reference" href="https://topface.com.tr/" target="_blank" rel="noopener" data-i18n="officialReference"></a>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>159 DH</strong>
+              <button class="add-button" data-name="Topface Sensitive 3 in 1 Concealer" data-product-key="topfaceSensitiveConcealer" data-price="159">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="Topface Skin Editor BB Cream" data-reference="https://topface.com.tr/">
+          <div class="product-image">
+            <span class="tag" data-i18n="trending"></span>
+            <img src="images/makeup/topface-product-06.jpg" alt="Topface Skin Editor BB cream">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="topfaceBbCream"></h3>
+            <a class="product-reference" href="https://topface.com.tr/" target="_blank" rel="noopener" data-i18n="officialReference"></a>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>149 DH</strong>
+              <button class="add-button" data-name="Topface Skin Editor BB Cream" data-product-key="topfaceBbCream" data-price="149">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="Topface Skin Editor Matte Primer Base" data-reference="https://topface.com.tr/">
+          <div class="product-image product-image-pair">
+            <span class="tag" data-i18n="bestseller"></span>
+            <img src="images/makeup/topface-product-07.jpg" alt="Topface Skin Editor Matte primer">
+            <img src="images/makeup/topface-product-10.jpg" alt="Topface Skin Editor Matte primer product image">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="topfacePrimer"></h3>
+            <a class="product-reference" href="https://topface.com.tr/" target="_blank" rel="noopener" data-i18n="officialReference"></a>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>149 DH</strong>
+              <button class="add-button" data-name="Topface Skin Editor Matte Primer Base" data-product-key="topfacePrimer" data-price="149">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="Topface Brow Styling Wax" data-reference="https://topface.com.tr/">
+          <div class="product-image">
+            <span class="tag" data-i18n="trending"></span>
+            <img src="images/makeup/topface-product-08.jpg" alt="Topface Brow Styling Wax">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="topfaceBrowWax"></h3>
+            <a class="product-reference" href="https://topface.com.tr/" target="_blank" rel="noopener" data-i18n="officialReference"></a>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>99 DH</strong>
+              <button class="add-button" data-name="Topface Brow Styling Wax" data-product-key="topfaceBrowWax" data-price="99">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="Topface Lipstick" data-reference="https://topface.com.tr/">
+          <div class="product-image">
+            <span class="tag" data-i18n="trending"></span>
+            <img src="images/makeup/topface-product-09.jpg" alt="Topface lipstick">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="topfaceLipstick"></h3>
+            <a class="product-reference" href="https://topface.com.tr/" target="_blank" rel="noopener" data-i18n="officialReference"></a>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>109 DH</strong>
+              <button class="add-button" data-name="Topface Lipstick" data-product-key="topfaceLipstick" data-price="109">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="Topface Skin Editor Matte Finishing Powder" data-reference="https://topface.com.tr/">
+          <div class="product-image">
+            <span class="tag" data-i18n="bestseller"></span>
+            <img src="images/makeup/topface-product-11.jpg" alt="Topface Skin Editor matte finishing powder">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="topfacePowder"></h3>
+            <a class="product-reference" href="https://topface.com.tr/" target="_blank" rel="noopener" data-i18n="officialReference"></a>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>139 DH</strong>
+              <button class="add-button" data-name="Topface Skin Editor Matte Finishing Powder" data-product-key="topfacePowder" data-price="139">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="Makeup" data-name="Topface Baked Choice Rich Touch" data-reference="https://topface.com.tr/">
+          <div class="product-image">
+            <span class="tag" data-i18n="new"></span>
+            <img src="images/makeup/topface-product-12.jpg" alt="Topface Baked Choice Rich Touch powder compact">
+          </div>
+          <div class="product-info">
+            <span class="product-category" data-i18n="makeupUpper"></span>
+            <h3 data-i18n="topfaceBakedChoice"></h3>
+            <a class="product-reference" href="https://topface.com.tr/" target="_blank" rel="noopener" data-i18n="officialReference"></a>
+            <button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button>
+            <div class="product-bottom">
+              <strong>119 DH</strong>
+              <button class="add-button" data-name="Topface Baked Choice Rich Touch" data-product-key="topfaceBakedChoice" data-price="119">
+                <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shop brand-collection" id="flormar">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="flormarEyebrow"></span>
+        <h2 data-i18n-html="flormarTitle"></h2>
+        <p data-i18n="flormarDescription"></p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="Makeup" data-name="Flormar Illuminating Primer">
+          <div class="product-image"><span class="tag" data-i18n="trending"></span><img src="images/makeup/flormar-product-01.jpg" alt="Flormar Illuminating Primer"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarPrimer"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>129 DH</strong><button class="add-button" data-name="Flormar Illuminating Primer" data-product-key="flormarPrimer" data-price="129"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Kiss Me More Lip Gloss">
+          <div class="product-image"><span class="tag" data-i18n="trending"></span><img src="images/makeup/flormar-product-02.jpg" alt="Flormar Kiss Me More lip gloss"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarKissGloss"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>99 DH</strong><button class="add-button" data-name="Flormar Kiss Me More Lip Gloss" data-product-key="flormarKissGloss" data-price="99"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Sheer Up Intense Lipstick">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/flormar-product-03.jpg" alt="Flormar Sheer Up Intense lipstick"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarSheerLipstick"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>99 DH</strong><button class="add-button" data-name="Flormar Sheer Up Intense Lipstick" data-product-key="flormarSheerLipstick" data-price="99"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Perfect Coverage Liquid Concealer">
+          <div class="product-image"><span class="tag" data-i18n="bestseller"></span><img src="images/makeup/flormar-product-04.jpg" alt="Flormar Perfect Coverage Liquid Concealer"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarPerfectConcealer"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>129 DH</strong><button class="add-button" data-name="Flormar Perfect Coverage Liquid Concealer" data-product-key="flormarPerfectConcealer" data-price="129"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Stay Perfect Concealer">
+          <div class="product-image"><span class="tag" data-i18n="trending"></span><img src="images/makeup/flormar-product-05.jpg" alt="Flormar Stay Perfect Concealer"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarStayPerfect"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>139 DH</strong><button class="add-button" data-name="Flormar Stay Perfect Concealer" data-product-key="flormarStayPerfect" data-price="139"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Makeup Base">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/flormar-product-06.jpg" alt="Flormar makeup base"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarBase"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>119 DH</strong><button class="add-button" data-name="Flormar Makeup Base" data-product-key="flormarBase" data-price="119"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Creamy Lipstick">
+          <div class="product-image"><span class="tag" data-i18n="trending"></span><img src="images/makeup/flormar-product-07.jpg" alt="Flormar creamy lipstick"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarLipstick"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>109 DH</strong><button class="add-button" data-name="Flormar Creamy Lipstick" data-product-key="flormarLipstick" data-price="109"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Perfect Coverage Foundation SPF 15">
+          <div class="product-image"><span class="tag" data-i18n="bestseller"></span><img src="images/makeup/flormar-product-08.jpg" alt="Flormar Perfect Coverage foundation SPF 15"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarFoundation"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>159 DH</strong><button class="add-button" data-name="Flormar Perfect Coverage Foundation SPF 15" data-product-key="flormarFoundation" data-price="159"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Loose Powder">
+          <div class="product-image"><span class="tag" data-i18n="bestseller"></span><img src="images/makeup/flormar-product-09.jpg" alt="Flormar loose powder"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarPowder"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>129 DH</strong><button class="add-button" data-name="Flormar Loose Powder" data-product-key="flormarPowder" data-price="129"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Blush-On">
+          <div class="product-image"><span class="tag" data-i18n="trending"></span><img src="images/makeup/flormar-product-10.jpg" alt="Flormar pink blush compact"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarBlush"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>109 DH</strong><button class="add-button" data-name="Flormar Blush-On" data-product-key="flormarBlush" data-price="109"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Longer Than Ever Mascara">
+          <div class="product-image"><span class="tag" data-i18n="trending"></span><img src="images/makeup/flormar-product-11.jpg" alt="Flormar Longer Than Ever mascara"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarMascara"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>119 DH</strong><button class="add-button" data-name="Flormar Longer Than Ever Mascara" data-product-key="flormarMascara" data-price="119"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Black November Makeup Set">
+          <div class="product-image"><span class="tag" data-i18n="trending"></span><img src="images/makeup/flormar-product-12.jpg" alt="Flormar Black November makeup collection"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarSaleSet"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>149 DH</strong><button class="add-button" data-name="Flormar Black November Makeup Set" data-product-key="flormarSaleSet" data-price="149"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar All Day Fix Matte Setting Spray">
+          <div class="product-image"><span class="tag" data-i18n="bestseller"></span><img src="images/makeup/flormar-product-13.jpg" alt="Flormar All Day Fix Matte setting spray"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarSettingSpray"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>129 DH</strong><button class="add-button" data-name="Flormar All Day Fix Matte Setting Spray" data-product-key="flormarSettingSpray" data-price="129"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Dewy Lip Booster">
+          <div class="product-image"><span class="tag" data-i18n="trending"></span><img src="images/makeup/flormar-product-14.jpg" alt="Flormar Dewy Lip Booster"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarLipBooster"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>99 DH</strong><button class="add-button" data-name="Flormar Dewy Lip Booster" data-product-key="flormarLipBooster" data-price="99"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar BB Cream SPF 20">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/flormar-product-15.jpg" alt="Flormar BB cream SPF 20"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarBbCream"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>139 DH</strong><button class="add-button" data-name="Flormar BB Cream SPF 20" data-product-key="flormarBbCream" data-price="139"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Nude Pink Lipstick">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/flormar-product-16.jpg" alt="Flormar nude pink lipstick"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarPinkLipstick"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>109 DH</strong><button class="add-button" data-name="Flormar Nude Pink Lipstick" data-product-key="flormarPinkLipstick" data-price="109"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Flormar Makeup Pack">
+          <div class="product-image"><span class="tag" data-i18n="bestseller"></span><img src="images/makeup/flormar-product-01.jpg" alt="Flormar Illuminating Primer"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="flormarPack"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>250 DH</strong><button class="add-button" data-name="Flormar Makeup Pack" data-product-key="flormarPack" data-price="250"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shop brand-collection" id="catrice">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="catriceEyebrow"></span>
+        <h2 data-i18n-html="catriceTitle"></h2>
+        <p data-i18n="catriceDescription"></p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card" data-category="Makeup" data-name="Catrice HD Liquid Coverage Foundation" data-product-key="catriceHdFoundation">
+          <div class="product-image"><img src="images/makeup/catrice-product-01.jpg" alt="Catrice HD Liquid Coverage Foundation"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceHdFoundation"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>99 DH</strong><button class="add-button" data-name="Catrice HD Liquid Coverage Foundation" data-product-key="catriceHdFoundation" data-price="99"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice True Skin High Cover Concealer" data-product-key="catriceTrueSkinConcealer">
+          <div class="product-image"><span class="tag" data-i18n="trending"></span><img src="images/makeup/catrice-product-02.jpg" alt="Catrice True Skin High Cover Concealer"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceTrueSkinConcealer"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>89 DH</strong><button class="add-button" data-name="Catrice True Skin High Cover Concealer" data-product-key="catriceTrueSkinConcealer" data-price="89"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Soft Blur Matte Setting Powder" data-product-key="catriceSettingPowder">
+          <div class="product-image"><img src="images/makeup/catrice-product-03.jpg" alt="Catrice Soft Blur Matte Setting Powder"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceSettingPowder"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>79 DH</strong><button class="add-button" data-name="Catrice Soft Blur Matte Setting Powder" data-product-key="catriceSettingPowder" data-price="79"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Soft Glam Baked Blush" data-product-key="catriceBakedBlush">
+          <div class="product-image"><span class="tag" data-i18n="trending"></span><img src="images/makeup/catrice-product-04.jpg" alt="Catrice Soft Glam Baked Blush"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceBakedBlush"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>79 DH</strong><button class="add-button" data-name="Catrice Soft Glam Baked Blush" data-product-key="catriceBakedBlush" data-price="79"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Cheek Flirt Face Stick" data-product-key="catriceCheekFlirt">
+          <div class="product-image"><img src="images/makeup/catrice-product-05.jpg" alt="Catrice Cheek Flirt Face Stick"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceCheekFlirt"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>69 DH</strong><button class="add-button" data-name="Catrice Cheek Flirt Face Stick" data-product-key="catriceCheekFlirt" data-price="69"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Under Eye Brightener Instant Awake" data-product-key="catriceEyeBrightener">
+          <div class="product-image"><img src="images/makeup/catrice-product-06.jpg" alt="Catrice Under Eye Brightener Instant Awake"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceEyeBrightener"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>79 DH</strong><button class="add-button" data-name="Catrice Under Eye Brightener Instant Awake" data-product-key="catriceEyeBrightener" data-price="79"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Slim'Matic Ultra Precise Brow Pencil" data-product-key="catriceBrowPencil">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/catrice-product-07.png" alt="Catrice Slim'Matic Ultra Precise Brow Pencil"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceBrowPencil"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>49 DH</strong><button class="add-button" data-name="Catrice Slim'Matic Ultra Precise Brow Pencil" data-product-key="catriceBrowPencil" data-price="49"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Care in Colours Lip Balm" data-product-key="catriceLipBalm">
+          <div class="product-image"><img src="images/makeup/catrice-product-08.jpg" alt="Catrice Care in Colours Lip Balm"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceLipBalm"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>59 DH</strong><button class="add-button" data-name="Catrice Care in Colours Lip Balm" data-product-key="catriceLipBalm" data-price="59"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Blush Affair Cream and Powder Palette" data-product-key="catriceBlushPalette">
+          <div class="product-image"><span class="tag" data-i18n="bestseller"></span><img src="images/makeup/catrice-product-09.jpg" alt="Catrice Blush Affair Cream and Powder Palette"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceBlushPalette"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>89 DH</strong><button class="add-button" data-name="Catrice Blush Affair Cream and Powder Palette" data-product-key="catriceBlushPalette" data-price="89"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Gloss Obsessed Lip Glaze" data-product-key="catriceLipGlaze">
+          <div class="product-image"><img src="images/makeup/catrice-product-10.jpg" alt="Catrice Gloss Obsessed Lip Glaze"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceLipGlaze"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>69 DH</strong><button class="add-button" data-name="Catrice Gloss Obsessed Lip Glaze" data-product-key="catriceLipGlaze" data-price="69"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Ten!sational 10 in 1 Dream Primer" data-product-key="catriceDreamPrimer">
+          <div class="product-image"><span class="tag" data-i18n="new"></span><img src="images/makeup/catrice-product-11.jpg" alt="Catrice Ten!sational 10 in 1 Dream Primer"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceDreamPrimer"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>89 DH</strong><button class="add-button" data-name="Catrice Ten!sational 10 in 1 Dream Primer" data-product-key="catriceDreamPrimer" data-price="89"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Instant Bright Serum Concealer" data-product-key="catriceSerumConcealer">
+          <div class="product-image"><img src="images/makeup/catrice-product-12.jpg" alt="Catrice Instant Bright Serum Concealer"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceSerumConcealer"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>89 DH</strong><button class="add-button" data-name="Catrice Instant Bright Serum Concealer" data-product-key="catriceSerumConcealer" data-price="89"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Lip Liner Collection" data-product-key="catriceLipLinerCollection">
+          <div class="product-image"><img src="images/makeup/catrice-product-13.png" alt="Assorted Catrice lip liner pencils in multiple shades"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceLipLinerCollection"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>49 DH</strong><button class="add-button" data-name="Catrice Lip Liner Collection" data-product-key="catriceLipLinerCollection" data-price="49"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Gel Glide Longlasting Lip Liner" data-product-key="catriceGelGlideLiner">
+          <div class="product-image"><img src="images/makeup/catrice-product-14.jpg" alt="Catrice Gel Glide Longlasting Lip Liner"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catriceGelGlideLiner"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>49 DH</strong><button class="add-button" data-name="Catrice Gel Glide Longlasting Lip Liner" data-product-key="catriceGelGlideLiner" data-price="49"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Catrice Plumping Lip Liner" data-product-key="catricePlumpingLiner">
+          <div class="product-image product-image-pair"><img src="images/makeup/catrice-product-15.png" alt="Catrice Plumping Lip Liner in brown shade"><img src="images/makeup/catrice-product-16.png" alt="Catrice Plumping Lip Liner pencil tip"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="catricePlumpingLiner"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>49 DH</strong><button class="add-button" data-name="Catrice Plumping Lip Liner" data-product-key="catricePlumpingLiner" data-price="49"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shop brand-collection" id="korean-skincare">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="koreanSkincareEyebrow"></span>
+        <h2 data-i18n-html="koreanSkincareTitle"></h2>
+        <p data-i18n="koreanSkincareDescription"></p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card" data-category="Skincare" data-name="Centella Skincare Collection" data-product-key="centellaCollection">
+          <div class="product-image"><img src="images/skincare/centella-collection.jpg" alt="Centella skincare collection"></div>
+          <div class="product-info"><span class="product-category" data-i18n="skincareUpper"></span><h3 data-i18n="centellaCollection"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>299 DH</strong><button class="add-button" data-name="Centella Skincare Collection" data-product-key="centellaCollection" data-price="299"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Skincare" data-name="Centella Soothing Serum" data-product-key="centellaSerum">
+          <div class="product-image"><img src="images/skincare/centella-serum.jpg" alt="Centella soothing serum"></div>
+          <div class="product-info"><span class="product-category" data-i18n="skincareUpper"></span><h3 data-i18n="centellaSerum"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>149 DH</strong><button class="add-button" data-name="Centella Soothing Serum" data-product-key="centellaSerum" data-price="149"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Skincare" data-name="Beauty of Joseon Green Plum Refreshing Cleanser" data-product-key="bojCleanser">
+          <div class="product-image"><img src="images/skincare/beauty-of-joseon-cleanser.jpg" alt="Beauty of Joseon Green Plum Refreshing Cleanser"></div>
+          <div class="product-info"><span class="product-category" data-i18n="skincareUpper"></span><h3 data-i18n="bojCleanser"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>129 DH</strong><button class="add-button" data-name="Beauty of Joseon Green Plum Refreshing Cleanser" data-product-key="bojCleanser" data-price="129"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Skincare" data-name="Anua Serum Duo" data-product-key="anuaSerumDuo">
+          <div class="product-image"><img src="images/skincare/anua-serum-duo.jpg" alt="Anua Azelaic Acid and Niacinamide serum duo"></div>
+          <div class="product-info"><span class="product-category" data-i18n="skincareUpper"></span><h3 data-i18n="anuaSerumDuo"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>239 DH</strong><button class="add-button" data-name="Anua Serum Duo" data-product-key="anuaSerumDuo" data-price="239"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Skincare" data-name="Anua Green Tea Pore Care" data-product-key="anuaGreenTeaCare">
+          <div class="product-image"><img src="images/skincare/anua-green-tea-care.jpg" alt="Anua green tea pore care tube"></div>
+          <div class="product-info"><span class="product-category" data-i18n="skincareUpper"></span><h3 data-i18n="anuaGreenTeaCare"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>139 DH</strong><button class="add-button" data-name="Anua Green Tea Pore Care" data-product-key="anuaGreenTeaCare" data-price="139"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Skincare" data-name="Korean Hydrating Cleanser" data-product-key="koreanHydratingCleanser">
+          <div class="product-image"><img src="images/skincare/korean-product-01.jpg" alt="Korean hydrating skincare cleanser"></div>
+          <div class="product-info"><span class="product-category" data-i18n="skincareUpper"></span><h3 data-i18n="koreanHydratingCleanser"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>129 DH</strong><button class="add-button" data-name="Korean Hydrating Cleanser" data-product-key="koreanHydratingCleanser" data-price="129"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Skincare" data-name="Korean Glow Serum" data-product-key="koreanGlowSerum">
+          <div class="product-image"><img src="images/skincare/korean-product-02.jpg" alt="Korean glow serum"></div>
+          <div class="product-info"><span class="product-category" data-i18n="skincareUpper"></span><h3 data-i18n="koreanGlowSerum"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>149 DH</strong><button class="add-button" data-name="Korean Glow Serum" data-product-key="koreanGlowSerum" data-price="149"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Skincare" data-name="Korean Serum Collection" data-product-key="koreanSerumCollection">
+          <div class="product-image"><img src="images/skincare/korean-product-03.jpg" alt="Korean serum collection"></div>
+          <div class="product-info"><span class="product-category" data-i18n="skincareUpper"></span><h3 data-i18n="koreanSerumCollection"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>279 DH</strong><button class="add-button" data-name="Korean Serum Collection" data-product-key="koreanSerumCollection" data-price="279"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Makeup" data-name="Korean Cushion Compact" data-product-key="koreanCushionCompact">
+          <div class="product-image"><img src="images/skincare/korean-product-04.jpg" alt="Korean cushion compact"></div>
+          <div class="product-info"><span class="product-category" data-i18n="makeupUpper"></span><h3 data-i18n="koreanCushionCompact"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>189 DH</strong><button class="add-button" data-name="Korean Cushion Compact" data-product-key="koreanCushionCompact" data-price="189"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Skincare" data-name="Korean Skincare Set" data-product-key="koreanSkincareSet">
+          <div class="product-image"><img src="images/skincare/korean-product-05.jpg" alt="Korean skincare set"></div>
+          <div class="product-info"><span class="product-category" data-i18n="skincareUpper"></span><h3 data-i18n="koreanSkincareSet"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>299 DH</strong><button class="add-button" data-name="Korean Skincare Set" data-product-key="koreanSkincareSet" data-price="299"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+        <article class="product-card" data-category="Skincare" data-name="Korean Nail and Cuticle Oil" data-product-key="koreanNailOil">
+          <div class="product-image"><img src="images/skincare/korean-product-06.jpg" alt="Korean nail and cuticle oil"></div>
+          <div class="product-info"><span class="product-category" data-i18n="skincareUpper"></span><h3 data-i18n="koreanNailOil"></h3><button class="details-button" type="button" data-product-details data-i18n="viewDetails"></button><div class="product-bottom"><strong>89 DH</strong><button class="add-button" data-name="Korean Nail and Cuticle Oil" data-product-key="koreanNailOil" data-price="89"><span data-i18n="addToBag"></span> <i class="fas fa-plus"></i></button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="product-modal" id="productModal" hidden>
+      <div class="product-modal-backdrop" data-close-product-modal></div>
+      <section class="product-modal-content" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+        <button class="product-modal-close" type="button" data-close-product-modal data-i18n-aria-label="closeDetails">
+          <i class="fas fa-xmark"></i>
+        </button>
+        <img class="product-modal-image" id="productModalImage" src="" alt="">
+        <div class="product-modal-info">
+          <span class="product-category" id="productModalCategory"></span>
+          <h2 id="productModalTitle"></h2>
+          <p id="productModalDescription"></p>
+          <h3 class="product-modal-usage-title" data-i18n="howToUse"></h3>
+          <p id="productModalUsage"></p>
+          <strong id="productModalPrice"></strong>
+          <button class="main-button" id="productModalAdd" type="button">
+            <span data-i18n="addToBag"></span> <i class="fas fa-plus"></i>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- BRAND STORY -->
+    <section class="story section" id="about">
+      <div class="story-image">
+        <img src="images/skincare/centella-collection.jpg" alt="Centella skincare collection">
+      </div>
+
+      <div class="story-text">
+        <span class="eyebrow" data-i18n="storyEyebrow"></span>
+        <h2 data-i18n-html="storyTitle"></h2>
+        <p data-i18n="storyDescription"></p>
+        <a href="#contact" class="main-button"><span data-i18n="discoverMore"></span> <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <span class="eyebrow" data-i18n="newsletterEyebrow"></span>
+      <h2 data-i18n="newsletterTitle"></h2>
+      <p data-i18n="newsletterDescription"></p>
+      <form id="newsletterForm">
+        <input type="email" data-i18n-placeholder="emailPlaceholder" placeholder="Enter your email address" required>
+        <button type="submit" data-i18n="subscribe"></button>
+      </form>
+      <p class="newsletter-message" id="newsletterMessage"></p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div>
+      <a href="#home" class="logo">LUMIÈRE<span>.</span></a>
+      <p data-i18n="footerTagline"></p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#shop" data-i18n="shop"></a>
+      <a href="#about" data-i18n="ourStory"></a>
+      <a href="mailto:hajar.batout07@gmail.com" data-i18n="emailUs"></a>
+    </div>
+
+    <div class="footer-contact">
+      <h3 data-i18n="contactDetails"></h3>
+      <a href="tel:+2120688643566">+2120688643566</a>
+      <a href="mailto:hajar.batout07@gmail.com">hajar.batout07@gmail.com</a>
+      <p><i class="fas fa-location-dot" aria-hidden="true"></i> <span data-i18n="casablanca"></span></p>
+    </div>
+
+    <div class="footer-social">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-pinterest-p"></i></a>
+    </div>
+
+    <p class="copyright">© <span id="year"></span> Lumière Beauty. <span data-i18n="copyright"></span></p>
+  </footer>
+
+  <!-- CART PANEL -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h2 data-i18n="shoppingBag"></h2>
+      <button id="closeCart" aria-label="Close cart" data-i18n-aria-label="closeCart"><i class="fas fa-xmark"></i></button>
+    </div>
+
+    <div class="cart-main">
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart" data-i18n="emptyCart"></p>
+      </div>
+
+      <form class="delivery-form" id="deliveryForm">
+        <h3 data-i18n="deliveryInformation"></h3>
+        <label>
+          <span data-i18n="customerName"></span>
+          <input type="text" name="customerName" id="customerName" autocomplete="name" required>
+        </label>
+        <label>
+          <span data-i18n="customerPhone"></span>
+          <input type="tel" name="customerPhone" id="customerPhone" autocomplete="tel" required>
+        </label>
+        <label>
+          <span data-i18n="deliveryArea"></span>
+          <select name="deliveryArea" id="deliveryArea">
+            <option value="casablanca" data-i18n="withinCasa"></option>
+            <option value="outside" data-i18n="outsideCasa"></option>
+          </select>
+        </label>
+        <label>
+          <span data-i18n="city"></span>
+          <input type="text" name="deliveryCity" id="deliveryCity" autocomplete="address-level2" required>
+        </label>
+        <label>
+          <span data-i18n="fullAddress"></span>
+          <textarea name="deliveryAddress" id="deliveryAddress" autocomplete="street-address" rows="2" required></textarea>
+        </label>
+      </form>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span data-i18n="subtotal"></span>
+        <strong id="cartSubtotal">0 DH</strong>
+      </div>
+      <div class="cart-summary-row">
+        <span data-i18n="delivery"></span>
+        <strong id="deliveryFee">0 DH</strong>
+      </div>
+      <small class="free-delivery-note" id="deliveryNote" data-i18n="freeDeliveryHint"></small>
+      <div class="cart-total">
+        <span data-i18n="total"></span>
+        <strong id="cartTotal">0 DH</strong>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn" type="button" data-i18n="sendOrder"></button>
+      <small data-i18n="orderPrivacyNote"></small>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

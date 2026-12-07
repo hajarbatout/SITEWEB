@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700">
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#f8efeb"/>
+      <stop offset="1" stop-color="#ead8d2"/>
+    </linearGradient>
+    <linearGradient id="tube" x2="1">
+      <stop stop-color="#171416"/>
+      <stop offset=".5" stop-color="#40383a"/>
+      <stop offset="1" stop-color="#100f10"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <rect width="700" height="700" fill="url(#background)"/>
+  <circle cx="550" cy="140" r="115" fill="#fff" opacity=".22"/>
+  <ellipse cx="350" cy="576" rx="155" ry="25" fill="#59474b" opacity=".22" filter="url(#shadow)"/>
+  <g transform="rotate(-12 350 360)">
+    <rect x="248" y="350" width="204" height="190" rx="14" fill="url(#tube)"/>
+    <rect x="248" y="338" width="204" height="25" fill="#c6a05b"/>
+    <rect x="270" y="288" width="160" height="58" rx="5" fill="#181516"/>
+    <rect x="282" y="201" width="136" height="95" rx="5" fill="#9d2540"/>
+    <path d="M282 201h136l-13-34h-110z" fill="#bf3e53"/>
+    <path d="M282 201h136v19H282z" fill="#83172f"/>
+    <text x="350" y="419" fill="#eee5d9" font-family="Georgia,serif" font-size="26" text-anchor="middle" letter-spacing="4">CHANEL</text>
+    <text x="350" y="461" fill="#c6a05b" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" letter-spacing="3">ROUGE COCO</text>
+  </g>
+  <text x="350" y="640" fill="#72545c" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" letter-spacing="5">LIP COLOR</text>
+</svg>
